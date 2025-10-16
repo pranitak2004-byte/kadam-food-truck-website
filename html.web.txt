@@ -1,0 +1,105 @@
+<!DOCTYPE html> <!-- This declares the document type as HTML5 -->
+<html lang="en"> <!-- Sets the language to English -->
+<head>
+    <meta charset="UTF-8"> <!-- Ensures special characters are handled correctly -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes the site mobile-friendly -->
+    <title>Kadam Food Truck</title> <!-- The title of your website -->
+    <style> <!-- This is where we add CSS for styling -->
+        body {
+            font-family: Arial, sans-serif; /* Sets the font for the whole page */
+            background-color: #f4f4f4; /* Light gray background for a clean look */
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #ff6347; /* Orange color for the header to make it attractive (like food vibes) */
+            color: white; /* White text for contrast */
+            padding: 10px; /* Adds some space around the header */
+            text-align: center; /* Centers the text */
+        }
+        nav a {
+            margin: 10px; /* Space between navigation links */
+            color: black; /* Black color for links */
+            text-decoration: none; /* Removes underlines from links */
+        }
+        .menu {
+            padding: 20px; /* Adds padding to the menu section */
+        }
+        .order-form {
+            padding: 20px; /* Adds padding to the order form */
+            border: 1px solid #ddd; /* A light border for the form to make it stand out */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Kadam Food Truck</h1> <!-- Main heading for the home page -->
+        <p>Your favorite spot for tasty breakfast and meals!</p> <!-- Short description -->
+        <nav> <!-- Navigation bar for easy access to sections -->
+            <a href="#menu">Menu</a>
+            <a href="#order">Order Now</a>
+            <a href="#login">Login</a>
+        </nav>
+    </header>
+    
+    <section id="menu" class="menu"> <!-- Section for the menu -->
+        <h2>Our Menu</h2>
+        <p><strong>Breakfast (8 AM - 11 AM):</strong></p>
+        <ul>
+            <li>Poha - 25 Rs/plate</li>
+            <li>Sheera - 25 Rs/plate</li>
+            <li>Upma - 25 Rs/plate</li>
+            <li>Sabudana Khichdi - 30 Rs/plate (Tuesday & Thursday)</li>
+        </ul>
+        <p><strong>All Day Items (8 AM - 8 PM):</strong></p>
+        <ul>
+            <li>Vada Pav - 18 Rs</li>
+            <li>Samosa - 18 Rs</li>
+            <li>Tea - 10 Rs</li>
+            <li>Coffee - 15 Rs</li>
+        </ul>
+        <p><strong>Lunch (12 PM - 3 PM):</strong></p>
+        <ul>
+            <li>Rice Plate with 2 Chapatis, Bhaji, Rice, Dal - 70 Rs</li>
+        </ul>
+    </section>
+    
+    <section id="order" class="order-form"> <!-- Section for placing orders -->
+        <h2>Place Your Order</h2>
+        <form> <!-- A simple form for users to select items -->
+            <label for="item">Select Item:</label>
+            <select id="item">
+                <option value="poha">Poha (25 Rs)</option>
+                <option value="sheera">Sheera (25 Rs)</option>
+                <!-- You can add more options here for other items -->
+            </select><br>
+            
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" min="1" max="10" value="1"> <!-- Allows users to choose quantity -->
+            
+            <label for="payment">Payment Method:</label>
+            <select id="payment">
+                <option value="cash">Cash on Delivery</option>
+                <option value="online">Online Payment</option>
+            </select><br>
+            
+            <button type="submit">Submit Order</button> <!-- Button to submit the order -->
+        </form>
+    </section>
+    
+    <section id="login"> <!-- Section for user login -->
+        <h2>Login</h2>
+        <form>
+            <label for="username">Username:</label>
+            <input type="text" id="username"><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password"><br>
+            <button type="submit">Login</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Kadam Food Truck. All rights reserved.</p> <!-- Footer with copyright -->
+    </footer>
+</body>
+</html>
